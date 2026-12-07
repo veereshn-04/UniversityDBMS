@@ -322,7 +322,7 @@ The defaults assume a 10-point CGPA scale, a pass mark of 40 out of 100, a 70% a
 
 ## Author
 
-Your Name · [GitHub profile](https://github.com/your-username)
+Veeresh N [GitHub profile](https://github.com/veereshn)
 
 ## License
 
