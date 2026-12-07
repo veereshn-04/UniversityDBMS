@@ -324,6 +324,3 @@ The defaults assume a 10-point CGPA scale, a pass mark of 40 out of 100, a 70% a
 
 Veeresh N [GitHub profile](https://github.com/veereshn)
 
-## License
-
-Add the license of your choice (for example MIT) as a `LICENSE` file.
